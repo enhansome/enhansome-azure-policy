@@ -200,8 +200,8 @@
             "id": 1157425580,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-20T09:04:29Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-22T13:13:15Z",
+            "open_issues": 21,
             "owner": "Azure",
             "repo": "azure-policy-linter",
             "stars": 30,
@@ -362,7 +362,7 @@
             "open_issues": 0,
             "owner": "gettek",
             "repo": "terraform-azurerm-policy-as-code",
-            "stars": 173,
+            "stars": 174,
             "topics": [
               "azure",
               "azure-policy",
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T16:55:54.958Z",
+    "last_updated": "2026-11-22T17:22:28.871Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
