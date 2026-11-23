@@ -15,11 +15,11 @@
             "id": 98492017,
             "language": "Open Policy Agent",
             "license": "MIT",
-            "last_commit": "2026-10-28T18:31:12Z",
+            "last_commit": "2026-11-23T20:48:18Z",
             "open_issues": 325,
             "owner": "Azure",
             "repo": "azure-policy",
-            "stars": 1697,
+            "stars": 1698,
             "topics": [
               "azure",
               "policy"
@@ -61,7 +61,7 @@
             "language": "PowerShell",
             "license": "MIT",
             "last_commit": "2026-11-21T01:41:49Z",
-            "open_issues": 30,
+            "open_issues": 32,
             "owner": "Azure",
             "repo": "enterprise-azure-policy-as-code",
             "stars": 559,
@@ -88,8 +88,8 @@
             "id": 764046303,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-11-21T04:15:27Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-23T08:18:40Z",
+            "open_issues": 6,
             "owner": "Azure",
             "repo": "Azure-Landing-Zones-Library",
             "stars": 160,
@@ -120,7 +120,7 @@
             "open_issues": 16,
             "owner": "Azure",
             "repo": "policy-compliance-scan",
-            "stars": 67,
+            "stars": 68,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.107Z"
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T17:22:28.871Z",
+    "last_updated": "2026-11-23T21:39:14.309Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",

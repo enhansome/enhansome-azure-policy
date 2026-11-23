@@ -154,11 +154,11 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 
 ## Microsoft Repositories and Tools
 
-* [azure/azure-policy](https://github.com/azure/azure-policy) ⭐ 1,697 | 🐛 325 | 🌐 Open Policy Agent | 📅 2026-10-28
+* [azure/azure-policy](https://github.com/azure/azure-policy) ⭐ 1,698 | 🐛 325 | 🌐 Open Policy Agent | 📅 2026-11-23
 * [azure/community-policy](https://github.com/azure/community-policy) ⭐ 708 | 🐛 6 | 🌐 Open Policy Agent | 📅 2026-10-19
-* [azure/enterprise-azure-policy-as-code](https://github.com/azure/enterprise-azure-policy-as-code) ⭐ 559 | 🐛 30 | 🌐 PowerShell | 📅 2026-11-21
-* [azure/azure-landing-zones-library](https://github.com/Azure/Azure-Landing-Zones-Library) ⭐ 160 | 🐛 5 | 🌐 PowerShell | 📅 2026-11-21
-* [azure/policy-compliance-scan](https://github.com/azure/policy-compliance-scan) ⭐ 67 | 🐛 16 | 🌐 JavaScript | 📅 2024-08-10
+* [azure/enterprise-azure-policy-as-code](https://github.com/azure/enterprise-azure-policy-as-code) ⭐ 559 | 🐛 32 | 🌐 PowerShell | 📅 2026-11-21
+* [azure/azure-landing-zones-library](https://github.com/Azure/Azure-Landing-Zones-Library) ⭐ 160 | 🐛 6 | 🌐 PowerShell | 📅 2026-11-23
+* [azure/policy-compliance-scan](https://github.com/azure/policy-compliance-scan) ⭐ 68 | 🐛 16 | 🌐 JavaScript | 📅 2024-08-10
 * [azure/manage-azure-policy](https://github.com/azure/manage-azure-policy) ⚠️ Archived
 * [azure/azurepolicyagents](https://github.com/Azure/AzurePolicyAgents) ⭐ 40 | 🐛 8 | 🌐 PowerShell | 📅 2026-09-14
 * [microsoft/azurepolicytestframework](https://github.com/microsoft/AzurePolicyTestFramework) ⭐ 40 | 🐛 11 | 🌐 HCL | 📅 2026-10-20
@@ -487,4 +487,4 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
