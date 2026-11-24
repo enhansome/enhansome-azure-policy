@@ -61,7 +61,7 @@
             "language": "PowerShell",
             "license": "MIT",
             "last_commit": "2026-11-21T01:41:49Z",
-            "open_issues": 32,
+            "open_issues": 35,
             "owner": "Azure",
             "repo": "enterprise-azure-policy-as-code",
             "stars": 559,
@@ -88,7 +88,7 @@
             "id": 764046303,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-11-23T08:18:40Z",
+            "last_commit": "2026-11-24T08:27:12Z",
             "open_issues": 6,
             "owner": "Azure",
             "repo": "Azure-Landing-Zones-Library",
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T21:39:14.309Z",
+    "last_updated": "2026-11-24T20:19:09.091Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
