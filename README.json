@@ -19,7 +19,7 @@
             "open_issues": 325,
             "owner": "Azure",
             "repo": "azure-policy",
-            "stars": 1698,
+            "stars": 1700,
             "topics": [
               "azure",
               "policy"
@@ -43,7 +43,7 @@
             "open_issues": 6,
             "owner": "Azure",
             "repo": "Community-Policy",
-            "stars": 708,
+            "stars": 709,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.107Z"
@@ -60,8 +60,8 @@
             "id": 337162838,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-11-21T01:41:49Z",
-            "open_issues": 35,
+            "last_commit": "2026-11-24T23:16:04Z",
+            "open_issues": 31,
             "owner": "Azure",
             "repo": "enterprise-azure-policy-as-code",
             "stars": 559,
@@ -273,7 +273,7 @@
             "open_issues": 4,
             "owner": "JulianHayward",
             "repo": "Azure-MG-Sub-Governance-Reporting",
-            "stars": 985,
+            "stars": 986,
             "topics": [
               "azure",
               "azure-policies",
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T20:19:09.091Z",
+    "last_updated": "2026-11-25T19:34:01.528Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
