@@ -19,7 +19,7 @@
             "open_issues": 325,
             "owner": "Azure",
             "repo": "azure-policy",
-            "stars": 1700,
+            "stars": 1701,
             "topics": [
               "azure",
               "policy"
@@ -204,7 +204,7 @@
             "open_issues": 21,
             "owner": "Azure",
             "repo": "azure-policy-linter",
-            "stars": 30,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-10-08T16:54:58.603Z"
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T19:15:39.945Z",
+    "last_updated": "2026-11-27T19:09:22.809Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
