@@ -270,7 +270,7 @@
             "language": "PowerShell",
             "license": "MIT",
             "last_commit": "2026-09-11T16:29:00Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "JulianHayward",
             "repo": "Azure-MG-Sub-Governance-Reporting",
             "stars": 986,
@@ -954,7 +954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:09:22.809Z",
+    "last_updated": "2026-11-28T17:47:42.605Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
