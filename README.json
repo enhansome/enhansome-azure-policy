@@ -15,11 +15,11 @@
             "id": 98492017,
             "language": "Open Policy Agent",
             "license": "MIT",
-            "last_commit": "2026-11-23T20:48:18Z",
-            "open_issues": 325,
+            "last_commit": "2026-12-05T21:51:42Z",
+            "open_issues": 331,
             "owner": "Azure",
             "repo": "azure-policy",
-            "stars": 1701,
+            "stars": 1704,
             "topics": [
               "azure",
               "policy"
@@ -39,11 +39,11 @@
             "id": 221338252,
             "language": "Open Policy Agent",
             "license": "MIT",
-            "last_commit": "2026-10-19T15:00:59Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-30T19:04:05Z",
+            "open_issues": 12,
             "owner": "Azure",
             "repo": "Community-Policy",
-            "stars": 709,
+            "stars": 710,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.107Z"
@@ -60,11 +60,11 @@
             "id": 337162838,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-12-01T20:12:50Z",
-            "open_issues": 32,
+            "last_commit": "2026-12-15T21:24:55Z",
+            "open_issues": 35,
             "owner": "Azure",
             "repo": "enterprise-azure-policy-as-code",
-            "stars": 560,
+            "stars": 563,
             "topics": [
               "azure",
               "azure-pipeline",
@@ -88,11 +88,11 @@
             "id": 764046303,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:26:01Z",
+            "last_commit": "2026-12-28T08:16:28Z",
             "open_issues": 5,
             "owner": "Azure",
             "repo": "Azure-Landing-Zones-Library",
-            "stars": 160,
+            "stars": 164,
             "topics": [
               "azure",
               "azure-policies",
@@ -200,8 +200,8 @@
             "id": 1157425580,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:12:37Z",
-            "open_issues": 22,
+            "last_commit": "2026-12-20T13:12:13Z",
+            "open_issues": 21,
             "owner": "Azure",
             "repo": "azure-policy-linter",
             "stars": 31,
@@ -259,6 +259,71 @@
       "items": [
         {
           "node_type": "item",
+          "title": "AzGovViz",
+          "description": "JulianHayward/Azure-MG-Sub-Governance-Reporting",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Azure Governance Visualizer aka AzGovViz is a PowerShell script that captures Azure Governance related information such as Azure Policy, RBAC (a lot more) by polling Azure ARM, Storage and Microsoft Graph APIs.",
+            "homepage": null,
+            "id": 242074500,
+            "language": "PowerShell",
+            "license": "MIT",
+            "last_commit": "2026-09-11T16:29:00Z",
+            "open_issues": 5,
+            "owner": "JulianHayward",
+            "repo": "Azure-MG-Sub-Governance-Reporting",
+            "stars": 985,
+            "topics": [
+              "azure",
+              "azure-policies",
+              "azuregovernance",
+              "azurepolicy",
+              "rbac-roles"
+            ]
+          },
+          "first_seen": "2026-08-28T20:59:12.107Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Bylaw: a PowerShell DSL for Azure Policy authoring",
+          "description": "markwragg/PowerShell-Bylaw",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An open-source PowerShell module that gives Azure Policy authors a Pester-style DSL.",
+            "homepage": "https://bylaw.cloud",
+            "id": 1471870191,
+            "language": "PowerShell",
+            "license": "MIT",
+            "last_commit": "2026-12-28T19:56:07Z",
+            "open_issues": 0,
+            "owner": "markwragg",
+            "repo": "PowerShell-Bylaw",
+            "stars": 5,
+            "topics": [
+              "azure",
+              "azure-policy",
+              "dsl",
+              "infrastructure-as-code",
+              "policy",
+              "policy-as-code",
+              "powershell",
+              "powershell-dsl",
+              "powershell-module",
+              "testing"
+            ]
+          },
+          "first_seen": "2027-01-01T17:41:06.916Z"
+        }
+      ],
+      "title": "Community Tools"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
           "title": "julianhayward/azure-mg-sub-governance-reporting",
           "description": "JulianHayward/Azure-MG-Sub-Governance-Reporting",
           "children": [],
@@ -273,7 +338,7 @@
             "open_issues": 5,
             "owner": "JulianHayward",
             "repo": "Azure-MG-Sub-Governance-Reporting",
-            "stars": 986,
+            "stars": 985,
             "topics": [
               "azure",
               "azure-policies",
@@ -300,7 +365,7 @@
             "open_issues": 4,
             "owner": "globalbao",
             "repo": "azure-policy-as-code",
-            "stars": 186,
+            "stars": 182,
             "topics": [
               "armtemplates",
               "azure",
@@ -335,7 +400,7 @@
             "open_issues": 1,
             "owner": "salesforce",
             "repo": "cloud-guardrails",
-            "stars": 183,
+            "stars": 181,
             "topics": [
               "azure",
               "azure-security",
@@ -359,10 +424,10 @@
             "language": "HCL",
             "license": "MIT",
             "last_commit": "2026-08-20T11:33:38Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "gettek",
             "repo": "terraform-azurerm-policy-as-code",
-            "stars": 174,
+            "stars": 176,
             "topics": [
               "azure",
               "azure-policy",
@@ -399,7 +464,7 @@
             "open_issues": 3,
             "owner": "TaoYang-Cloud",
             "repo": "azurepolicy",
-            "stars": 147,
+            "stars": 146,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.107Z"
@@ -420,7 +485,7 @@
             "open_issues": 6,
             "owner": "fawohlsc",
             "repo": "azure-policy-testing",
-            "stars": 116,
+            "stars": 115,
             "topics": [
               "azure",
               "azurepolicy",
@@ -451,7 +516,7 @@
             "open_issues": 7,
             "owner": "JimGBritt",
             "repo": "AzurePolicy",
-            "stars": 111,
+            "stars": 110,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:12.107Z"
@@ -779,7 +844,7 @@
             "id": 221944750,
             "language": "HCL",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T22:34:11Z",
+            "last_commit": "2026-12-28T06:58:54Z",
             "open_issues": 0,
             "owner": "claranet",
             "repo": "terraform-azurerm-policy",
@@ -930,6 +995,27 @@
         },
         {
           "node_type": "item",
+          "title": "kweiland/azure-policy-builder",
+          "description": "KWeiland/Azure-Policy-Builder",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Point-and-click builder for Azure Policy definitions and initiatives. Connect tiles visually, browse 2,300+ built-in policies by use case, import existing JSON and export to Portal JSON, Bicep or Azure CLI. Runs fully in the browser, no backend.",
+            "homepage": null,
+            "id": 1481845845,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-03T10:11:07Z",
+            "open_issues": 0,
+            "owner": "KWeiland",
+            "repo": "Azure-Policy-Builder",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2027-01-01T17:41:06.916Z"
+        },
+        {
+          "node_type": "item",
           "title": "yangdeal/azure_policy_deployment",
           "description": "yangdeal/azure_policy_deployment",
           "children": [],
@@ -954,7 +1040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:13:52.270Z",
+    "last_updated": "2027-01-01T17:41:06.916Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
@@ -962,11 +1048,11 @@
       "id": 445070068,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-10T03:07:11Z",
+      "last_commit": "2026-12-08T06:39:18Z",
       "open_issues": 0,
       "owner": "globalbao",
       "repo": "awesome-azure-policy",
-      "stars": 553,
+      "stars": 554,
       "topics": [
         "awesome",
         "awesome-list",
@@ -980,7 +1066,7 @@
         "policy-as-code"
       ]
     },
-    "original_repository_sha": "9bcbb94ec15493192d795ee167605026809eb801",
+    "original_repository_sha": "274b9934f80be3cc2dde1899cddb8968b604525b",
     "enhanced_repository": "enhansome/enhansome-azure-policy",
     "enhanced_repository_description": null,
     "title": "Awesome Azure Policy with stars"

@@ -23,7 +23,7 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [Design Azure Policy as Code workflows](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-as-code)
 * [Enterprise Policy As Code (EPAC)](https://azure.github.io/enterprise-azure-policy-as-code/)
 * [Get compliance data of Azure resources](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/get-compliance-data)
-* [Policies included in Azure Landing Zones reference implementations](https://github.com/Azure/Enterprise-Scale/blob/main/docs/ESLZ-Policies.md) ⭐ 1,973 | 🐛 6 | 🌐 PowerShell | 📅 2026-12-02
+* [Policies included in Azure Landing Zones reference implementations](https://github.com/Azure/Enterprise-Scale/blob/main/docs/ESLZ-Policies.md) ⭐ 1,972 | 🐛 6 | 🌐 PowerShell | 📅 2026-12-30
 * [Secure your cluster with Azure Policy](https://docs.microsoft.com/en-us/azure/aks/use-azure-policy?toc=/azure/governance/policy/toc.json\&bc=/azure/governance/policy/breadcrumb/toc.json)
 * [Remediate non-compliant resources with Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/remediate-resources?tabs=azure-portal)
 * [Safe deployment of Azure Policy assignments](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/policy-safe-deployment-practices)
@@ -72,6 +72,7 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [Azure Custom Policy- PostgreSQL Product - Compliance Report not Available- New Feature Request](https://techcommunity.microsoft.com/t5/microsoft-developer-community/azure-custom-policy-postgresql-product-compliance-report-not/ba-p/4140715)
 * [Azure Enterprise Policy as Code – A New Approach](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-enterprise-policy-as-code-a-new-approach/ba-p/3607843)
 * [Azure Enterprise Policy as Code – Azure Landing Zones Integration](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-enterprise-policy-as-code-azure-landing-zones-integration/ba-p/3642784)
+* [Azure governance and management at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-governance--management--microsoft-ignite-2026/4571751)
 * [Azure Policy – Perform policy operations through Azure DevOps](https://techcommunity.microsoft.com/t5/azure-paas-blog/azure-policy-perform-policy-operations-through-azure-devops/ba-p/2045515)
 * [Azure Policy Exemption Validation](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-policy-exemption-validation/ba-p/3859133)
 * [Azure Policy for Kubernetes releases support for custom policy](https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-policy-for-kubernetes-releases-support-for-custom-policy/ba-p/2699466)
@@ -110,6 +111,7 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [Generally available: Azure API Management - expanded support for Azure Policy definitions](https://azure.microsoft.com/en-us/updates/generally-available-azure-api-management-expanded-support-for-azure-policy-definitions/)
 * [Generally available: Azure Policy support for Azure Site Recovery](https://azure.microsoft.com/en-gb/updates/asr-policy-support-ga/)
 * [Govern your Azure Firewall configuration with Azure Policies](https://techcommunity.microsoft.com/t5/azure-network-security-blog/govern-your-azure-firewall-configuration-with-azure-policies/ba-p/4189902)
+* [Granular control with scoped enforcement actions in Azure Policy for AKS](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/granular-control-with-scoped-enforcement-actions-in-azure-policy-for-aks/4571773)
 * [Guest configuration renames to machine configuration](https://techcommunity.microsoft.com/t5/azure-governance-and-management/coming-soon-guest-configuration-renames-to-machine-configuration/ba-p/3474116)
 * [How Does Azure Policies In Enterprise-Scale Landing Zone Help?](https://techcommunity.microsoft.com/t5/azure-architecture-blog/how-does-azure-policies-in-enterprise-scale-landing-zone-help/ba-p/2121478)
 * [How to build an audit Azure Policy with multiple parameters](https://techcommunity.microsoft.com/t5/itops-talk-blog/how-to-build-an-audit-azure-policy-with-multiple-parameters/ba-p/1866062)
@@ -121,6 +123,7 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [Implementing Azure Policy using Terraform](https://techcommunity.microsoft.com/t5/azure-paas-blog/implementing-azure-policy-using-terraform/ba-p/1423775)
 * [Important change released for Guest Configuration audit policies](https://techcommunity.microsoft.com/t5/azure-governance-and-management/important-change-released-for-guest-configuration-audit-policies/ba-p/1655316)
 * [Infrastructure as Code Testing with Azure Policy](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/infrastructure-as-code-testing-with-azure-policy/ba-p/3921765)
+* [Introducing Azure Baseline Security Mode: a simpler path to secure-by-default Azure](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/introducing-azure-baseline-security-mode-a-simpler-path-to-secure-by-default-azu/4573056)
 * [Introducing Compliance Substate for Azure Policy Exemptions](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/introducing-compliance-substate-for-azure-policy-exemptions/4541703)
 * [Introducing Kubernetes-Native Policy Validation with CEL and VAP in Azure Policy](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/introducing-kubernetes-native-policy-validation-with-cel-and-vap-in-azure-policy/4534585)
 * [Introducing the Azure Policy Community Repo](https://techcommunity.microsoft.com/t5/azure-governance-and-management/introducing-the-azure-policy-community-repo/ba-p/4220084)
@@ -151,18 +154,19 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [Using GitHub for Azure Policy as Code](https://techcommunity.microsoft.com/t5/azure-governance-and-management/using-github-for-azure-policy-as-code/ba-p/1886464)
 * [What's the difference between Group Policy and Azure Policy?](https://techcommunity.microsoft.com/t5/itops-talk-blog/what-s-the-difference-between-group-policy-and-azure-policy/ba-p/1016312)
 * [What’s new across Azure Governance services, Microsoft Build 2024](https://techcommunity.microsoft.com/t5/azure-governance-and-management/what-s-new-across-azure-governance-services-microsoft-build-2024/ba-p/4150428)
+* [Who, not just what: identity-aware Azure Policy for real-time governance](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/who-not-just-what-identity-aware-azure-policy-for-real-time-governance/4570015)
 
 ## Microsoft Repositories and Tools
 
-* [azure/azure-policy](https://github.com/azure/azure-policy) ⭐ 1,701 | 🐛 325 | 🌐 Open Policy Agent | 📅 2026-11-23
-* [azure/community-policy](https://github.com/azure/community-policy) ⭐ 709 | 🐛 8 | 🌐 Open Policy Agent | 📅 2026-10-19
-* [azure/enterprise-azure-policy-as-code](https://github.com/azure/enterprise-azure-policy-as-code) ⭐ 560 | 🐛 32 | 🌐 PowerShell | 📅 2026-12-01
-* [azure/azure-landing-zones-library](https://github.com/Azure/Azure-Landing-Zones-Library) ⭐ 160 | 🐛 5 | 🌐 PowerShell | 📅 2026-12-01
+* [azure/azure-policy](https://github.com/azure/azure-policy) ⭐ 1,704 | 🐛 331 | 🌐 Open Policy Agent | 📅 2026-12-05
+* [azure/community-policy](https://github.com/azure/community-policy) ⭐ 710 | 🐛 12 | 🌐 Open Policy Agent | 📅 2026-12-30
+* [azure/enterprise-azure-policy-as-code](https://github.com/azure/enterprise-azure-policy-as-code) ⭐ 563 | 🐛 35 | 🌐 PowerShell | 📅 2026-12-15
+* [azure/azure-landing-zones-library](https://github.com/Azure/Azure-Landing-Zones-Library) ⭐ 164 | 🐛 5 | 🌐 PowerShell | 📅 2026-12-28
 * [azure/policy-compliance-scan](https://github.com/azure/policy-compliance-scan) ⭐ 68 | 🐛 16 | 🌐 JavaScript | 📅 2024-08-10
 * [azure/manage-azure-policy](https://github.com/azure/manage-azure-policy) ⚠️ Archived
 * [azure/azurepolicyagents](https://github.com/Azure/AzurePolicyAgents) ⭐ 40 | 🐛 8 | 🌐 PowerShell | 📅 2026-09-14
 * [microsoft/azurepolicytestframework](https://github.com/microsoft/AzurePolicyTestFramework) ⭐ 40 | 🐛 11 | 🌐 HCL | 📅 2026-10-20
-* [azure/azure-policy-linter](https://github.com/Azure/azure-policy-linter) ⭐ 31 | 🐛 22 | 🌐 C# | 📅 2026-11-29
+* [azure/azure-policy-linter](https://github.com/Azure/azure-policy-linter) ⭐ 31 | 🐛 21 | 🌐 C# | 📅 2026-12-20
 * [azure-samples/aca-azure-policy](https://github.com/Azure-Samples/aca-azure-policy) ⚠️ Archived
 * [azure/regulatory-compliance-initiatives](https://github.com/Azure/regulatory-compliance-initiatives) ⚠️ Archived
 * [azure cyber security maturity model (CMMC) policy mapping](https://aka.ms/cmmc/alzmap)
@@ -440,8 +444,9 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 
 ## Community Tools
 
+* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting) ⭐ 985 | 🐛 5 | 🌐 PowerShell | 📅 2026-09-11
+* [Bylaw: a PowerShell DSL for Azure Policy authoring](https://github.com/markwragg/PowerShell-Bylaw) ⭐ 5 | 🐛 0 | 🌐 PowerShell | 📅 2026-12-28
 * [AzAdvertizer](https://www.azadvertizer.net/)
-* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting) ⭐ 986 | 🐛 5 | 🌐 PowerShell | 📅 2026-09-11
 * [Azure Policy Intellisense](https://marketplace.visualstudio.com/items?itemName=justin-grote.azure-policy-intellisense)
 * [Azure Policy and Governance Pipelines Tasks](https://marketplace.visualstudio.com/items?itemName=razorspoint.rp-build-release-azurepolicy)
 * [Cloud Guardrails](https://cloud-guardrails.readthedocs.io/en/latest/)
@@ -449,13 +454,13 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 
 ## Community Repositories
 
-* [julianhayward/azure-mg-sub-governance-reporting](https://github.com/julianhayward/azure-mg-sub-governance-reporting) ⭐ 986 | 🐛 5 | 🌐 PowerShell | 📅 2026-09-11
-* [globalbao/azure-policy-as-code](https://github.com/globalbao/azure-policy-as-code) ⭐ 186 | 🐛 4 | 🌐 HCL | 📅 2024-04-20
+* [julianhayward/azure-mg-sub-governance-reporting](https://github.com/julianhayward/azure-mg-sub-governance-reporting) ⭐ 985 | 🐛 5 | 🌐 PowerShell | 📅 2026-09-11
+* [globalbao/azure-policy-as-code](https://github.com/globalbao/azure-policy-as-code) ⭐ 182 | 🐛 4 | 🌐 HCL | 📅 2024-04-20
 * [salesforce/cloud-guardrails](https://github.com/salesforce/cloud-guardrails) ⚠️ Archived
-* [gettek/terraform-azurerm-policy-as-code](https://github.com/gettek/terraform-azurerm-policy-as-code) ⭐ 174 | 🐛 0 | 🌐 HCL | 📅 2026-08-20
-* [tyconsulting/azurepolicy](https://github.com/tyconsulting/azurepolicy) ⭐ 147 | 🐛 3 | 🌐 PowerShell | 📅 2025-03-08
-* [fawohlsc/azure-policy-testing](https://github.com/fawohlsc/azure-policy-testing) ⭐ 116 | 🐛 6 | 🌐 PowerShell | 📅 2024-01-18
-* [jimgbritt/azurepolicy](https://github.com/jimgbritt/azurepolicy) ⭐ 111 | 🐛 7 | 🌐 PowerShell | 📅 2023-03-14
+* [gettek/terraform-azurerm-policy-as-code](https://github.com/gettek/terraform-azurerm-policy-as-code) ⭐ 176 | 🐛 1 | 🌐 HCL | 📅 2026-08-20
+* [tyconsulting/azurepolicy](https://github.com/tyconsulting/azurepolicy) ⭐ 146 | 🐛 3 | 🌐 PowerShell | 📅 2025-03-08
+* [fawohlsc/azure-policy-testing](https://github.com/fawohlsc/azure-policy-testing) ⭐ 115 | 🐛 6 | 🌐 PowerShell | 📅 2024-01-18
+* [jimgbritt/azurepolicy](https://github.com/jimgbritt/azurepolicy) ⭐ 110 | 🐛 7 | 🌐 PowerShell | 📅 2023-03-14
 * [matthiasguentert/azure-naming-convention-initiative](https://github.com/matthiasguentert/azure-naming-convention-initiative) ⭐ 53 | 🐛 0 | 🌐 Bicep | 📅 2025-09-26
 * [andrewmatveychuk/azure.policy](https://github.com/andrewmatveychuk/azure.policy) ⭐ 50 | 🐛 0 | 🌐 Bicep | 📅 2025-11-03
 * [faridabharmal/azuregovernance](https://github.com/faridabharmal/azuregovernance) ⭐ 41 | 🐛 0 | 📅 2019-07-09
@@ -470,13 +475,14 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 * [azsec/azure-policy](https://github.com/azsec/azure-policy) ⭐ 6 | 🐛 1 | 🌐 Shell | 📅 2023-01-10
 * [globalbao/terraform-azurerm-policy-exemptions](https://github.com/globalbao/terraform-azurerm-policy-exemptions) ⚠️ Archived
 * [siddharthtanna7/azpolicygenerator](https://github.com/siddharthtanna7/AzPolicyGenerator) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2025-04-23
-* [claranet/terraform-azurerm-policy](https://github.com/claranet/terraform-azurerm-policy) ⭐ 5 | 🐛 0 | 🌐 HCL | 📅 2026-11-30
+* [claranet/terraform-azurerm-policy](https://github.com/claranet/terraform-azurerm-policy) ⭐ 5 | 🐛 0 | 🌐 HCL | 📅 2026-12-28
 * [jtracey93/tf-az-dine-policy-assignment](https://github.com/jtracey93/tf-az-dine-policy-assignment) ⭐ 4 | 🐛 0 | 🌐 HCL | 📅 2021-02-03
 * [charotamine/policytests](https://github.com/charotamine/policytests) ⭐ 3 | 🐛 0 | 🌐 HCL | 📅 2021-09-10
 * [john-joyner/azure-policy](https://github.com/john-joyner/azure-policy) ⭐ 3 | 🐛 0 | 📅 2025-11-14
 * [andrewcluey/terraform-azurerm-policy-definition](https://github.com/andrewcluey/terraform-azurerm-policy-definition) ⭐ 2 | 🐛 0 | 🌐 HCL | 📅 2021-06-14
 * [charotamine/azurepolicy\_bicep](https://github.com/charotamine/azurepolicy_bicep) ⭐ 1 | 🐛 0 | 🌐 Bicep | 📅 2021-09-23
 * [fawohlsc/azure-policy-samples](https://github.com/fawohlsc/azure-policy-samples) ⭐ 1 | 🐛 0 | 📅 2021-11-19
+* [kweiland/azure-policy-builder](https://github.com/KWeiland/Azure-Policy-Builder) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-03
 * [yangdeal/azure\_policy\_deployment](https://github.com/yangdeal/azure_policy_deployment) ⭐ 0 | 🐛 0 | 🌐 HCL | 📅 2019-12-10
 * [stefanrothnet/azure-policy](https://github.com/stefanrothnet/azure-policy)
 
@@ -487,4 +493,4 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
