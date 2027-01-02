@@ -1040,7 +1040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T17:41:06.916Z",
+    "last_updated": "2027-01-02T16:33:15.918Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon",
@@ -1052,7 +1052,7 @@
       "open_issues": 0,
       "owner": "globalbao",
       "repo": "awesome-azure-policy",
-      "stars": 554,
+      "stars": 555,
       "topics": [
         "awesome",
         "awesome-list",
